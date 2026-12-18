@@ -40,21 +40,21 @@
         "bpmn-js-element-templates": "^2.27.0"
     },
     "devDependencies": {
-        "@bpmn-io/properties-panel": "3.60.3",
+        "@bpmn-io/properties-panel": "3.62.0",
         "@vitest/browser-playwright": "5.1.2",
         "bpmn-js": "18.33.1",
         "bpmn-js-create-append-anything": "2.2.0",
-        "bpmn-js-element-templates": "2.41.0",
+        "bpmn-js-element-templates": "2.44.0",
         "bpmn-js-properties-panel": "5.65.4",
         "camunda-bpmn-js-behaviors": "1.18.0",
         "camunda-bpmn-moddle": "8.0.2",
         "diagram-js": "15.30.1",
         "moddle": "8.2.1",
-        "playwright": "1.65.2",
+        "playwright": "1.66.0",
         "typescript": "7.0.2",
-        "vite": "8.4.1",
+        "vite": "8.4.3",
         "vitest": "5.1.2",
-        "zeebe-bpmn-moddle": "2.0.1"
+        "zeebe-bpmn-moddle": "2.1.0"
     },
     "packageManager": "yarn@4.18.0"
 }
